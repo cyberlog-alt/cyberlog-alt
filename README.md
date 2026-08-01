@@ -1,4 +1,10 @@
-## Hi there 👋
+### . . .
+
+- **stack:** java / python / web
+- **mode:** dark
+- **log:** `git push --force`
+
+
 
 <!--
 **cyberlog-alt/cyberlog-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
