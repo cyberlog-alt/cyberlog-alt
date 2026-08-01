@@ -1,6 +1,6 @@
 ### . . .
 
-- **stack:** java / python / web
+- **stack:** java / python /c++ / web
 - **mode:** dark
 - **log:** `git push --force`
 
